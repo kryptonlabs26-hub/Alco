@@ -1,0 +1,60 @@
+# ── Dependencies (huge, never needs indexing) ──
+node_modules/
+**/node_modules/
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+
+# ── Build / compiled output ──
+dist/
+build/
+.next/
+.vite/
+*.tsbuildinfo
+staticfiles/
+media/
+
+# ── Lock files (large, low context value) ──
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+Pipfile.lock
+poetry.lock
+
+# ── Env & secrets (never send to the model) ──
+.env
+.env.*
+*.pem
+*.key
+secrets.json
+
+# ── Django specifics ──
+db.sqlite3
+*.sqlite3
+migrations/**/0*.py
+# (keep migrations/__init__.py and the latest migration if you need it in context)
+
+# ── Version control / IDE noise ──
+.git/
+.vscode/
+.idea/
+*.log
+*.tmp
+
+# ── Large binary / media assets ──
+*.zip
+*.tar.gz
+*.mp4
+*.mov
+*.psd
+*.pdf
+public/assets/**/*.png
+public/assets/**/*.jpg
+
+# ── Test coverage / cache ──
+coverage/
+.pytest_cache/
+.mypy_cache/
+htmlcov/
